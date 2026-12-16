@@ -2,13 +2,13 @@
     {
         "moneda": "USD",
         "nombre": "Oficial",
-        "promedio": 939.7554,
-        "fechaActualizacion": "2026-12-16T11:16:32.309849"
+        "promedio": 939.9151,
+        "fechaActualizacion": "2026-12-16T20:23:31.763132"
     },
     {
         "moneda": "USD",
         "nombre": "Paralelo",
-        "promedio": 1058.0,
-        "fechaActualizacion": "2026-12-16T11:16:32.309849"
+        "promedio": 1060.9,
+        "fechaActualizacion": "2026-12-16T20:23:31.763132"
     }
 ]
